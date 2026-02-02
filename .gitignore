@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Project and IDE
+/cmake-build-debug/
+/.idea
+/build/
+bike_cpp
+bike_cpp.exe
